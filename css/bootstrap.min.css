@@ -1,0 +1,254 @@
+/* Custom Styling Camp-Apps: Sage Green, Soft Orange, & Warm Cream */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fcfaf6; /* Latar belakang krem super santai */
+  color: #3c403d;
+  padding-bottom: 60px;
+}
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+/* Navigasi Atas - Hijau Kalem dengan Aksen Oranye Lembut */
+.bg-success {
+  background: #607260 !important; /* Hijau Sage/Zaitun Kalem */
+  border-bottom: 4px solid #e0825f; /* Oranye Kalem/Terracotta */
+}
+.text-success {
+  color: #506350 !important;
+}
+.text-white {
+  color: #ffffff !important;
+}
+.text-center {
+  text-align: center;
+}
+.fw-bold {
+  font-weight: 600;
+}
+
+/* Judul Navbar & Tombol Keluar (Diperbaiki Bebas Biru/Merah) */
+.navbar-brand {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+.navbar-brand:hover {
+  color: #f7f5ee !important;
+}
+.navbar .btn-danger {
+  background-color: #e0825f !important;
+  color: #ffffff !important;
+  border: none !important;
+}
+.navbar .btn-danger:hover {
+  background-color: #cd714f !important;
+}
+
+/* Kartu Konten */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e8e4dc;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(96, 114, 96, 0.04);
+  overflow: hidden;
+}
+.card-header {
+  padding: 15px 20px;
+  background: #607260;
+  color: white;
+  font-weight: 600;
+  border-bottom: 3px solid #e0825f;
+}
+.card-body {
+  padding: 25px;
+  background-color: #ffffff;
+}
+
+/* Desain Tabel Santai */
+.table-responsive {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8e4dc;
+  background: white;
+}
+.table {
+  width: 100%;
+  margin-bottom: 0;
+  color: #3c403d;
+  vertical-align: middle;
+  border-collapse: collapse;
+}
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #edebe4;
+  padding: 12px 15px;
+}
+.table-dark {
+  color: #ffffff;
+  background-color: #4a584a;
+  border-color: #4a584a;
+}
+/* Efek Sorot Baris Berwarna Krem Lembut */
+.table-hover tbody tr:hover {
+  background-color: #f7f4eb !important;
+  transition: 0.2s;
+}
+
+/* Tombol Oranye Lembut, Hijau Kalem, & Abu-abu */
+.btn {
+  display: inline-block;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: pointer;
+  padding: 0.45rem 1.2rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  border: none;
+}
+.btn-sm {
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+}
+.btn-success {
+  color: #ffffff;
+  background-color: #e0825f;
+} /* Oranye Kalem */
+.btn-success:hover {
+  background-color: #cd714f;
+  transform: translateY(-1px);
+}
+.btn-danger {
+  color: #ffffff;
+  background-color: #c95a49;
+} /* Merah Bata Kalem untuk Hapus Data */
+.btn-danger:hover {
+  background-color: #b34a3a;
+}
+.btn-secondary {
+  color: #ffffff;
+  background-color: #8a948a;
+} /* Abu-abu Hijau Muted */
+.btn-secondary:hover {
+  background-color: #737c73;
+}
+.w-100 {
+  width: 100% !important;
+}
+
+/* Formulir Input */
+.form-label {
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555a55;
+}
+.form-control,
+.form-select {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+  color: #3c403d;
+  background-color: #faf9f5; /* Kolom input krem tipis */
+  border: 1px solid #dcd9cf;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+/* Fokus form berubah warna ke Oranye Kalem */
+.form-control:focus,
+.form-select:focus {
+  border-color: #e0825f;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(224, 130, 95, 0.2);
+  background-color: #ffffff;
+}
+
+/* Badge Status Kondisi */
+.badge {
+  display: inline-block;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.75em;
+  font-weight: 700;
+  border-radius: 6px;
+  color: white;
+}
+.bg-success {
+  background-color: #768d76 !important;
+} /* Hijau Kalem */
+.bg-warning {
+  background-color: #e6a15c !important;
+  color: #fff !important;
+} /* Oranye Kuning Muted */
+.bg-danger {
+  background-color: #c95a49 !important;
+}
+.img-thumbnail {
+  padding: 0.25rem;
+  background-color: #ffffff;
+  border: 2px solid #e0825f;
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tombol Cetak PDF */
+.btn-primary {
+  color: #ffffff;
+  background-color: #e0825f;
+}
+.btn-primary:hover {
+  background-color: #cd714f;
+}
+
+/* Modal Box Pop-up Modern */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(50, 55, 50, 0.5);
+  z-index: 1050;
+  overflow-y: auto;
+  backdrop-filter: blur(3px);
+}
+.modal:target {
+  display: block;
+}
+.modal-dialog {
+  max-width: 520px;
+  margin: 2rem auto;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #607260;
+  color: white;
+  border-bottom: 3px solid #e0825f;
+}
+.modal-body {
+  padding: 20px;
+  background-color: #fdfcf9;
+}
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px;
+  border-top: 1px solid #f0ede6;
+  gap: 8px;
+  background: #f7f5ee;
+}
